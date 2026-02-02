@@ -1,0 +1,67 @@
+[
+ 
+  {
+    "id": 1,
+    "img": "img/1.jpg",
+    "name": "Pandora ring",
+    "price": 650,
+    "old_price": 800,
+    "catetory": "electronics"
+  },
+  {
+    "id": 2,
+    "img": "img/2.jpg",
+    "name": "silver ring",
+    "price": 400,
+    "old_price": 450,
+    "catetory": "electronics"
+  },
+  {
+    "id": 3,
+    "img": "img/3.jpg",
+    "name": "Men's bracelet",
+    "price": 1000,
+    "old_price": 1200,
+    "catetory": "electronics"
+  },
+  {
+    "id": 4,
+    "img": "img/4.jpg",
+    "name": "necklace butterfly",
+    "price": 250,
+    "old_price": 350,
+    "catetory": "electronics"
+  },
+  {
+    "id": 5,
+    "img": "img/6.jpg",
+    "name": "Van Cleef bracelet",
+    "price": 800,
+    "old_price": 950,
+    "catetory": "electronics"
+  }
+  ,{
+     "id": 6,
+    "img": "img/7.jpg",
+    "name": "A ring",
+    "price": 600,
+    "old_price": 750,
+    "catetory": "electronics"
+  }
+  ,{
+     "id": 7,
+    "img": "img/8.jpg",
+    "name": "silver ring",
+    "price": 850,
+    "old_price": 950,
+    "catetory": "electronics"
+  }
+  ,{
+     "id": 8,
+    "img": "img/9.jpg",
+    "name": "Breslet",
+    "price": 250,
+    "old_price": 300,
+    "catetory": "electronics"
+  }
+]
